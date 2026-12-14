@@ -37,7 +37,7 @@ The code for the website is in the `Final website code` folder. The final versio
 ## Repository structure
 
 ```
-UCL-BASC0005-QM2-DataViz/
+ucl-basc0005-data-science-and-visualisation/
 ├── Courseworks/          # Weekly exercises (Part 1)
 ├── Final website code/   # Code for the website project (Part 2)
 │   └── qm_final.ipynb    # Final version
